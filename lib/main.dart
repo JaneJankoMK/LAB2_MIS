@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lab2/screens/byCategory.dart';
+import '../screens/byCategory.dart';
 import '../screens/home.dart';
 import '../screens/mealDetail.dart';
 
